@@ -1,0 +1,17 @@
+user,date,score,top_signal,technique,new_countries,z_failures,z_off_hours_logins,z_distinct_hosts,z_mb_out,z_new_country,role
+u0903,2026-10-17,9.38,mb_out,T1567 Exfiltration Over Web Service,,1.0,1.0,1.69,5.69,0.0,it_admin
+u1315,2026-10-17,9.32,failures,T1110 Brute Force,,7.0,0.0,1.35,0.97,0.0,developer
+u1363,2026-10-17,9.25,new_country,T1078 Valid Accounts,US,0.0,1.0,1.0,1.25,6.0,sales
+u0206,2026-10-17,9.06,new_country,T1078 Valid Accounts,JP,0.0,0.0,0.0,3.06,6.0,sales
+u1181,2026-10-17,9.02,failures,T1110 Brute Force,,5.0,2.0,2.02,0.0,0.0,it_admin
+u0648,2026-10-17,8.72,distinct_hosts,T1021 Remote Services,,4.0,0.0,4.72,0.0,0.0,it_admin
+u1234,2026-10-17,8.27,mb_out,T1567 Exfiltration Over Web Service,,0.0,0.0,0.0,8.27,0.0,it_admin
+u0856,2026-10-17,8.0,failures,T1110 Brute Force,,6.0,1.0,1.0,0.0,0.0,office
+u0447,2026-10-17,8.0,new_country,T1078 Valid Accounts,US,1.0,0.0,0.0,1.0,6.0,sales
+u0784,2026-10-17,7.85,failures,T1110 Brute Force,,6.0,0.0,0.0,1.85,0.0,office
+u0849,2026-10-17,7.64,failures,T1110 Brute Force,,7.0,0.0,0.0,0.64,0.0,office
+u0491,2026-10-17,7.63,new_country,T1078 Valid Accounts,FR,0.0,1.0,0.0,0.63,6.0,sales
+u1466,2026-10-17,7.45,failures,T1110 Brute Force,,7.0,0.0,0.0,0.45,0.0,office
+u1027,2026-10-17,7.2,distinct_hosts,T1021 Remote Services,,0.0,0.0,5.4,1.8,0.0,developer
+u0187,2026-10-17,7.03,mb_out,T1567 Exfiltration Over Web Service,,0.0,0.0,0.0,7.03,0.0,it_admin
+u1320,2026-10-17,7.0,failures,T1110 Brute Force,,7.0,0.0,0.0,0.0,0.0,office
